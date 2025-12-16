@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Dr. Ai 爱医生",
+  "description": "基于 Google Gemini 的智能健康管理平台。功能包括AI健康咨询、食物热量分析、个性化运动生成、以及重大疾病筛查与预防。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
